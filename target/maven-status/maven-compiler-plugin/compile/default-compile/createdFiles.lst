@@ -1,9 +1,11 @@
-com\demo\controller\QRCodeService.class
+com\demo\util\SnowflakeIdGenerator.class
 com\demo\controller\DeepSeekHttpClient.class
-com\demo\controller\QRCodeRequest.class
-com\demo\controller\QRCodeResponse.class
+com\demo\util\QrCodeGenerator.class
+com\demo\controller\QrCodeController$1.class
+com\demo\util\FileNameUtil.class
 com\demo\DeepSeekApiApplication.class
 com\demo\controller\LogGenerator.class
+com\demo\controller\QrCodeController.class
 com\demo\Config\SchedulerConfig.class
-com\demo\controller\QRCodeController.class
-com\demo\controller\SnowflakeIdGenerator.class
+com\demo\dto\QrCodeRequestDTO.class
+com\demo\dto\QrCodeResponseDTO.class
