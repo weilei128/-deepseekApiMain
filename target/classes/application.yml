@@ -1,0 +1,23 @@
+logging:
+  level:
+    root: INFO
+  file:
+    name: /logs/${spring.application.name}.log
+    max-size: 5MB      # 单个文件最大大小
+    max-history: 30     # 保留天数
+    enabled: false
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"
+# application.yml
+spring:
+  application:
+    name: log-generator-demo
+
+
+
+  # 定时任务线程池配置（可选）
+  task:
+    scheduling:
+      pool:
+        size: 5  # 默认是1，建议调大
+      thread-name-prefix: scheduled-task-
