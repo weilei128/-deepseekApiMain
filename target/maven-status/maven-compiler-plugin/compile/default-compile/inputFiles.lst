@@ -1,8 +1,9 @@
 E:\deepseekApi\src\main\java\com\demo\Config\SchedulerConfig.java
+E:\deepseekApi\src\main\java\com\demo\controller\QRCodeResponse.java
 E:\deepseekApi\src\main\java\com\demo\DeepSeekApiApplication.java
 E:\deepseekApi\src\main\java\com\demo\controller\LogGenerator.java
-E:\deepseekApi\src\main\java\com\demo\controller\QrCodeController.java
-E:\deepseekApi\src\main\java\com\demo\service\QrCodeService.java
+E:\deepseekApi\src\main\java\com\demo\controller\QRCodeController.java
+E:\deepseekApi\src\main\java\com\demo\controller\SnowflakeIdGenerator.java
+E:\deepseekApi\src\main\java\com\demo\controller\QRCodeRequest.java
 E:\deepseekApi\src\main\java\com\demo\controller\DeepSeekHttpClient.java
-E:\deepseekApi\src\main\java\com\demo\util\FileNameUtil.java
-E:\deepseekApi\src\main\java\com\demo\util\SnowFlakeUtil.java
+E:\deepseekApi\src\main\java\com\demo\controller\QRCodeService.java
